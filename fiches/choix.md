@@ -10,6 +10,7 @@
 - Droits : à faire valider avant tout usage réel
 - Fichier : 558 Mo, 279 millions de paramètres en F16
 - Mémoire : environ 1,1 Go en float32
+- Version : commit b5113eb3, fichiers vérifiés
 
 ## Multilingual Zeroshot Small
 - Données : paires de phrases, plus des textes écrits par une IA, 33 langues
@@ -21,3 +22,4 @@
 - Droits : garder les fichiers LICENSE et NOTICE
 - Fichier : 563 Mo, 141 millions de paramètres en F32
 - Mémoire : environ 0,6 Go en float32
+- Version : commit 414e20d3, pas encore téléchargé
