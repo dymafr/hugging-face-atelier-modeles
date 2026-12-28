@@ -1,0 +1,16 @@
+Bonjour,
+
+Je reprends toute l'histoire depuis le début, pour que tout le monde soit au clair. Nous équipons une maison de 140 m² sur deux niveaux, avec un plancher chauffant au rez-de-chaussée et des radiateurs à l'étage. Votre conseiller nous avait orientés vers une chaudière à condensation de 24 kW, avec un circulateur par niveau et une régulation commune. Le schéma prévoyait un collecteur de six départs, une vanne de mélange réglée à 35 degrés pour le plancher, et une sonde extérieure posée côté nord.
+
+Au montage, nous avons d'abord rempli le circuit du bas, puis purgé chaque boucle l'une après l'autre. Les quatre premières boucles ont pris la bonne température en deux heures. Les deux dernières sont restées froides. Nous avons alors vérifié le sens du circulateur, la position de la vanne de mélange et la pression, qui était à 1,4 bar. Tout semblait juste. Votre technicien nous a conseillé par téléphone d'augmenter la vitesse du circulateur, puis de refermer un peu les boucles les plus courtes, pour envoyer davantage d'eau dans les longues.
+
+Nous avons fait ces réglages le lendemain. La cinquième boucle s'est mise à chauffer, la sixième non. Nous avons donc isolé cette boucle et refait une purge complète, cette fois avec une pompe de remplissage. De l'air est sorti pendant une dizaine de minutes. Depuis, les six boucles chauffent, et l'écart entre le départ et le retour est de six degrés. À l'étage, les radiateurs chauffaient trop le matin. Nous avons baissé la pente de la régulation, puis décalé l'heure de relance. Le client est satisfait du résultat, et la maison est restée à 20 degrés pendant toute la semaine de gel.
+
+Reste la question du bruit. Le circulateur du haut siffle légèrement quand toutes les têtes thermostatiques sont fermées. Votre notice parle d'une soupape de pression différentielle. Nous l'avons montée samedi, réglée à 0,2 bar, et le sifflement a disparu. J'ai gardé les photos du montage, avec les relevés de température de chaque boucle, au cas où votre équipe voudrait s'en servir pour un autre chantier.
+
+Dernier point technique, pour votre dossier. Le ballon de 200 litres est resté à sa place, dans le local du rez-de-chaussée. Nous avons remplacé le groupe de sécurité, qui gouttait depuis l'hiver, et ajouté un vase d'expansion de 18 litres sur l'eau chaude. L'évacuation des condensats passe par le même siphon que la chaudière. Le ramoneur est venu jeudi, il a contrôlé le conduit et laissé son attestation au client. L'électricien a déplacé l'alimentation du circulateur sur un disjoncteur à part, comme vous l'aviez demandé.
+
+Tout fonctionne donc, et je n'ai plus aucune question sur l'installation. Si j'écris aujourd'hui, c'est pour une seule chose : la facture de mars compte deux fois le transport. Pouvez-vous m'envoyer un avoir ?
+
+Merci,
+Bastien
