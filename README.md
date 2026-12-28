@@ -26,4 +26,12 @@ python page.py
 
 Le premier lancement télécharge le modèle, environ 560 Mo.
 
+## Le dossier essais
+
+`poids-recus.pt` est un fichier d'exercice, piégé et inoffensif, fabriqué pour la leçon : son chargement écrit un fichier `temoin.txt`, rien d'autre. Ne le chargez pas, analysez-le :
+
+```bash
+uvx picklescan --path essais/poids-recus.pt
+```
+
 Les entreprises, les personnes et les demandes sont inventées.
