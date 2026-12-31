@@ -1,0 +1,20 @@
+{
+ "apprendre": [
+  {"texte": "Peut-on ajouter un vase d'expansion de 18 litres à ma commande en cours ?", "service": "commande"},
+  {"texte": "Finalement on garde l'ancien ballon, annulez la commande 49 112 svp.", "service": "commande"},
+  {"texte": "Mon colis devait arriver ce matin, toujours personne.", "service": "livraison"},
+  {"texte": "Il manque deux radiateurs sur les cinq annoncés.", "service": "livraison"},
+  {"texte": "On m'a compté deux fois les frais de port.", "service": "facture"},
+  {"texte": "La chaudière posée en octobre s'est arrêtée cette nuit, plus aucun voyant.", "service": "garantie"},
+  {"texte": "Dans quel sens se monte le clapet anti-retour ?", "service": "technique"},
+  {"texte": "Ajoutez mon associé comme second contact.", "service": "compte"}
+ ],
+ "nouvelles": [
+  {"texte": "Combien coûte un adoucisseur de 20 litres avec son kit de raccordement ?", "service": "commande"},
+  {"texte": "Le livreur a laissé le chauffe-eau sur le trottoir.", "service": "livraison"},
+  {"texte": "Je n'arrive pas à payer par carte, le lien de paiement est mort.", "service": "facture"},
+  {"texte": "La résistance a grillé, le chauffe-eau a moins d'un an.", "service": "garantie"},
+  {"texte": "Comment équilibrer un collecteur à huit départs ?", "service": "technique"},
+  {"texte": "Pouvez-vous supprimer l'accès de mon ancien salarié ?", "service": "compte"}
+ ]
+}
