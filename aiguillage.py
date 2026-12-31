@@ -4,11 +4,18 @@ from dataclasses import dataclass
 import torch
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
-NOM = "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7"
-VERSION = "b5113eb38ab63efdd7f280f8c144ea8b13f978ce"
-SERVICES = ["commande", "livraison", "facture", "garantie", "technique", "compte"]
-PHRASE = "Cette demande concerne : {}."
-MAX_JETONS = 480  # sur 512 : le reste est pour la phrase
+NOM = "Horizon-Labs/multilingual-zeroshot-small"
+VERSION = "414e20d3dcea7913b217342cb7913bfde65a6537"
+SERVICES = {
+    "commande": "passer, modifier ou annuler une commande",
+    "livraison": "un retard de livraison, un colis manquant ou abîmé",
+    "facture": "une facture, un paiement ou un remboursement",
+    "garantie": "un appareil en panne sous garantie",
+    "technique": "un conseil technique pour choisir, monter ou régler un appareil",
+    "compte": "l'accès au compte client, l'adresse ou les contacts",
+}
+PHRASE = "Cette demande concerne {}."
+MAX_JETONS = 480
 
 tokenizer = AutoTokenizer.from_pretrained(NOM, revision=VERSION)
 modele = AutoModelForSequenceClassification.from_pretrained(NOM, revision=VERSION, dtype=torch.float32).eval()
@@ -35,7 +42,7 @@ def noter(demandes, lot=6):
     """Un score par demande et par service."""
     if not demandes:
         return []
-    paires = [(d, PHRASE.format(s)) for d in demandes for s in SERVICES]
+    paires = [(d, PHRASE.format(s)) for d in demandes for s in SERVICES.values()]
     bruts = []
     for i in range(0, len(paires), lot):
         gauche, droite = map(list, zip(*paires[i:i + lot]))
@@ -47,7 +54,7 @@ def noter(demandes, lot=6):
 
 def meilleure(scores):
     """Le service au plus grand score."""
-    return Reponse(SERVICES[scores.index(max(scores))], max(scores))
+    return Reponse(list(SERVICES)[scores.index(max(scores))], max(scores))
 
 
 def classer(demandes):

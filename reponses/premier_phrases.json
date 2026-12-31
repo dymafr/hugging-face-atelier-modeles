@@ -1,0 +1,1805 @@
+{
+ "secondes": 0.463,
+ "reponses": [
+  {
+   "id": "V001",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.307
+  },
+  {
+   "id": "V002",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.512
+  },
+  {
+   "id": "V003",
+   "vrai": "commande",
+   "dit": "garantie",
+   "score": 0.414
+  },
+  {
+   "id": "V004",
+   "vrai": "compte",
+   "dit": "facture",
+   "score": 0.72
+  },
+  {
+   "id": "V005",
+   "vrai": "commande",
+   "dit": "compte",
+   "score": 0.304
+  },
+  {
+   "id": "V006",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.306
+  },
+  {
+   "id": "V007",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.45
+  },
+  {
+   "id": "V008",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.371
+  },
+  {
+   "id": "V009",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.346
+  },
+  {
+   "id": "V010",
+   "vrai": "garantie",
+   "dit": "commande",
+   "score": 0.376
+  },
+  {
+   "id": "V011",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.304
+  },
+  {
+   "id": "V012",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.313
+  },
+  {
+   "id": "V013",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.203
+  },
+  {
+   "id": "V014",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.324
+  },
+  {
+   "id": "V015",
+   "vrai": "commande",
+   "dit": "livraison",
+   "score": 0.327
+  },
+  {
+   "id": "V016",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.312
+  },
+  {
+   "id": "V017",
+   "vrai": "garantie",
+   "dit": "technique",
+   "score": 0.329
+  },
+  {
+   "id": "V018",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.301
+  },
+  {
+   "id": "V019",
+   "vrai": "commande",
+   "dit": "livraison",
+   "score": 0.434
+  },
+  {
+   "id": "V020",
+   "vrai": "compte",
+   "dit": "technique",
+   "score": 0.3
+  },
+  {
+   "id": "V021",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.655
+  },
+  {
+   "id": "V022",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.362
+  },
+  {
+   "id": "V023",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.738
+  },
+  {
+   "id": "V024",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.339
+  },
+  {
+   "id": "V025",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.402
+  },
+  {
+   "id": "V026",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.439
+  },
+  {
+   "id": "V027",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.286
+  },
+  {
+   "id": "V028",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.657
+  },
+  {
+   "id": "V029",
+   "vrai": "livraison",
+   "dit": "compte",
+   "score": 0.356
+  },
+  {
+   "id": "V030",
+   "vrai": "commande",
+   "dit": "facture",
+   "score": 0.361
+  },
+  {
+   "id": "V031",
+   "vrai": "facture",
+   "dit": "compte",
+   "score": 0.247
+  },
+  {
+   "id": "V032",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.302
+  },
+  {
+   "id": "V033",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.32
+  },
+  {
+   "id": "V034",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.222
+  },
+  {
+   "id": "V035",
+   "vrai": "facture",
+   "dit": "commande",
+   "score": 0.215
+  },
+  {
+   "id": "V036",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.267
+  },
+  {
+   "id": "V037",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.331
+  },
+  {
+   "id": "V038",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.329
+  },
+  {
+   "id": "V039",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.287
+  },
+  {
+   "id": "V040",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.572
+  },
+  {
+   "id": "V041",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.411
+  },
+  {
+   "id": "V042",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.271
+  },
+  {
+   "id": "V043",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.978
+  },
+  {
+   "id": "V044",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.289
+  },
+  {
+   "id": "V045",
+   "vrai": "facture",
+   "dit": "compte",
+   "score": 0.349
+  },
+  {
+   "id": "V046",
+   "vrai": "livraison",
+   "dit": "garantie",
+   "score": 0.325
+  },
+  {
+   "id": "V047",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.286
+  },
+  {
+   "id": "V048",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.285
+  },
+  {
+   "id": "V049",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.345
+  },
+  {
+   "id": "V050",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.368
+  },
+  {
+   "id": "V051",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.382
+  },
+  {
+   "id": "V052",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.397
+  },
+  {
+   "id": "V053",
+   "vrai": "facture",
+   "dit": "compte",
+   "score": 0.256
+  },
+  {
+   "id": "V054",
+   "vrai": "technique",
+   "dit": "livraison",
+   "score": 0.347
+  },
+  {
+   "id": "V055",
+   "vrai": "facture",
+   "dit": "livraison",
+   "score": 0.228
+  },
+  {
+   "id": "V056",
+   "vrai": "facture",
+   "dit": "commande",
+   "score": 0.459
+  },
+  {
+   "id": "V057",
+   "vrai": "technique",
+   "dit": "compte",
+   "score": 0.279
+  },
+  {
+   "id": "V058",
+   "vrai": "livraison",
+   "dit": "facture",
+   "score": 0.307
+  },
+  {
+   "id": "V059",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.676
+  },
+  {
+   "id": "V060",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.34
+  },
+  {
+   "id": "V061",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.915
+  },
+  {
+   "id": "V062",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.297
+  },
+  {
+   "id": "V063",
+   "vrai": "facture",
+   "dit": "garantie",
+   "score": 0.304
+  },
+  {
+   "id": "V064",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.517
+  },
+  {
+   "id": "V065",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.308
+  },
+  {
+   "id": "V066",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.301
+  },
+  {
+   "id": "V067",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.299
+  },
+  {
+   "id": "V068",
+   "vrai": "livraison",
+   "dit": "garantie",
+   "score": 0.28
+  },
+  {
+   "id": "V069",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.546
+  },
+  {
+   "id": "V070",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.304
+  },
+  {
+   "id": "V071",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.219
+  },
+  {
+   "id": "V072",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.513
+  },
+  {
+   "id": "V073",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.252
+  },
+  {
+   "id": "V074",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.383
+  },
+  {
+   "id": "V075",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.236
+  },
+  {
+   "id": "V076",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.268
+  },
+  {
+   "id": "V077",
+   "vrai": "livraison",
+   "dit": "garantie",
+   "score": 0.909
+  },
+  {
+   "id": "V078",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.247
+  },
+  {
+   "id": "V079",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.301
+  },
+  {
+   "id": "V080",
+   "vrai": "commande",
+   "dit": "garantie",
+   "score": 0.339
+  },
+  {
+   "id": "V081",
+   "vrai": "facture",
+   "dit": "garantie",
+   "score": 0.279
+  },
+  {
+   "id": "V082",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.314
+  },
+  {
+   "id": "V083",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.314
+  },
+  {
+   "id": "V084",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.48
+  },
+  {
+   "id": "V085",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.515
+  },
+  {
+   "id": "V086",
+   "vrai": "livraison",
+   "dit": "facture",
+   "score": 0.637
+  },
+  {
+   "id": "V087",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.567
+  },
+  {
+   "id": "V088",
+   "vrai": "garantie",
+   "dit": "technique",
+   "score": 0.285
+  },
+  {
+   "id": "V089",
+   "vrai": "facture",
+   "dit": "technique",
+   "score": 0.189
+  },
+  {
+   "id": "V090",
+   "vrai": "garantie",
+   "dit": "livraison",
+   "score": 0.356
+  },
+  {
+   "id": "V091",
+   "vrai": "commande",
+   "dit": "facture",
+   "score": 0.266
+  },
+  {
+   "id": "V092",
+   "vrai": "facture",
+   "dit": "commande",
+   "score": 0.247
+  },
+  {
+   "id": "V093",
+   "vrai": "compte",
+   "dit": "garantie",
+   "score": 0.286
+  },
+  {
+   "id": "V094",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.217
+  },
+  {
+   "id": "V095",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.249
+  },
+  {
+   "id": "V096",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.238
+  },
+  {
+   "id": "V097",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.31
+  },
+  {
+   "id": "V098",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.335
+  },
+  {
+   "id": "V099",
+   "vrai": "garantie",
+   "dit": "compte",
+   "score": 0.205
+  },
+  {
+   "id": "V100",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.479
+  },
+  {
+   "id": "V101",
+   "vrai": "garantie",
+   "dit": "technique",
+   "score": 0.283
+  },
+  {
+   "id": "V102",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.479
+  },
+  {
+   "id": "V103",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.418
+  },
+  {
+   "id": "V104",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.473
+  },
+  {
+   "id": "V105",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.334
+  },
+  {
+   "id": "V106",
+   "vrai": "compte",
+   "dit": "facture",
+   "score": 0.347
+  },
+  {
+   "id": "V107",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.27
+  },
+  {
+   "id": "V108",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.627
+  },
+  {
+   "id": "V109",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.396
+  },
+  {
+   "id": "V110",
+   "vrai": "technique",
+   "dit": "livraison",
+   "score": 0.358
+  },
+  {
+   "id": "V111",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.313
+  },
+  {
+   "id": "V112",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.302
+  },
+  {
+   "id": "V113",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.443
+  },
+  {
+   "id": "V114",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.573
+  },
+  {
+   "id": "V115",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.242
+  },
+  {
+   "id": "V116",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.274
+  },
+  {
+   "id": "V117",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.214
+  },
+  {
+   "id": "V118",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.294
+  },
+  {
+   "id": "V119",
+   "vrai": "commande",
+   "dit": "garantie",
+   "score": 0.219
+  },
+  {
+   "id": "V120",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.317
+  },
+  {
+   "id": "V121",
+   "vrai": "facture",
+   "dit": "livraison",
+   "score": 0.438
+  },
+  {
+   "id": "V122",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.6
+  },
+  {
+   "id": "V123",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.76
+  },
+  {
+   "id": "V124",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.517
+  },
+  {
+   "id": "V125",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.312
+  },
+  {
+   "id": "V126",
+   "vrai": "livraison",
+   "dit": "garantie",
+   "score": 0.333
+  },
+  {
+   "id": "V127",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.484
+  },
+  {
+   "id": "V128",
+   "vrai": "livraison",
+   "dit": "garantie",
+   "score": 0.556
+  },
+  {
+   "id": "V129",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.708
+  },
+  {
+   "id": "V130",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.555
+  },
+  {
+   "id": "V131",
+   "vrai": "garantie",
+   "dit": "technique",
+   "score": 0.851
+  },
+  {
+   "id": "V132",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.642
+  },
+  {
+   "id": "V133",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.957
+  },
+  {
+   "id": "V134",
+   "vrai": "facture",
+   "dit": "commande",
+   "score": 0.25
+  },
+  {
+   "id": "V135",
+   "vrai": "garantie",
+   "dit": "livraison",
+   "score": 0.314
+  },
+  {
+   "id": "V136",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.259
+  },
+  {
+   "id": "V137",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.478
+  },
+  {
+   "id": "V138",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.498
+  },
+  {
+   "id": "V139",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.667
+  },
+  {
+   "id": "V140",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.343
+  },
+  {
+   "id": "V141",
+   "vrai": "livraison",
+   "dit": "compte",
+   "score": 0.505
+  },
+  {
+   "id": "V142",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.444
+  },
+  {
+   "id": "V143",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.471
+  },
+  {
+   "id": "V144",
+   "vrai": "garantie",
+   "dit": "facture",
+   "score": 0.252
+  },
+  {
+   "id": "V145",
+   "vrai": "facture",
+   "dit": "commande",
+   "score": 0.255
+  },
+  {
+   "id": "V146",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.528
+  },
+  {
+   "id": "V147",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.766
+  },
+  {
+   "id": "V148",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.567
+  },
+  {
+   "id": "V149",
+   "vrai": "garantie",
+   "dit": "technique",
+   "score": 0.306
+  },
+  {
+   "id": "V150",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.287
+  },
+  {
+   "id": "V151",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.381
+  },
+  {
+   "id": "V152",
+   "vrai": "garantie",
+   "dit": "livraison",
+   "score": 0.572
+  },
+  {
+   "id": "V153",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.353
+  },
+  {
+   "id": "V154",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.544
+  },
+  {
+   "id": "V155",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.351
+  },
+  {
+   "id": "V156",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.342
+  },
+  {
+   "id": "V157",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.299
+  },
+  {
+   "id": "V158",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.659
+  },
+  {
+   "id": "V159",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.345
+  },
+  {
+   "id": "V160",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.325
+  },
+  {
+   "id": "V161",
+   "vrai": "commande",
+   "dit": "garantie",
+   "score": 0.276
+  },
+  {
+   "id": "V162",
+   "vrai": "technique",
+   "dit": "garantie",
+   "score": 0.573
+  },
+  {
+   "id": "V163",
+   "vrai": "facture",
+   "dit": "compte",
+   "score": 0.243
+  },
+  {
+   "id": "V164",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.815
+  },
+  {
+   "id": "V165",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.654
+  },
+  {
+   "id": "V166",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.244
+  },
+  {
+   "id": "V167",
+   "vrai": "commande",
+   "dit": "garantie",
+   "score": 0.253
+  },
+  {
+   "id": "V168",
+   "vrai": "technique",
+   "dit": "garantie",
+   "score": 0.37
+  },
+  {
+   "id": "V169",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.282
+  },
+  {
+   "id": "V170",
+   "vrai": "commande",
+   "dit": "facture",
+   "score": 0.315
+  },
+  {
+   "id": "V171",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.412
+  },
+  {
+   "id": "V172",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.387
+  },
+  {
+   "id": "V173",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.344
+  },
+  {
+   "id": "V174",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.308
+  },
+  {
+   "id": "V175",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.276
+  },
+  {
+   "id": "V176",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.38
+  },
+  {
+   "id": "V177",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.505
+  },
+  {
+   "id": "V178",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.74
+  },
+  {
+   "id": "V179",
+   "vrai": "facture",
+   "dit": "garantie",
+   "score": 0.302
+  },
+  {
+   "id": "V180",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.782
+  },
+  {
+   "id": "V181",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.303
+  },
+  {
+   "id": "V182",
+   "vrai": "garantie",
+   "dit": "commande",
+   "score": 0.456
+  },
+  {
+   "id": "V183",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.275
+  },
+  {
+   "id": "V184",
+   "vrai": "livraison",
+   "dit": "compte",
+   "score": 0.298
+  },
+  {
+   "id": "V185",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.525
+  },
+  {
+   "id": "V186",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.863
+  },
+  {
+   "id": "V187",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.304
+  },
+  {
+   "id": "V188",
+   "vrai": "livraison",
+   "dit": "facture",
+   "score": 0.224
+  },
+  {
+   "id": "V189",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.426
+  },
+  {
+   "id": "V190",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.59
+  },
+  {
+   "id": "V191",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.261
+  },
+  {
+   "id": "V192",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.519
+  },
+  {
+   "id": "V193",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.265
+  },
+  {
+   "id": "V194",
+   "vrai": "technique",
+   "dit": "commande",
+   "score": 0.406
+  },
+  {
+   "id": "V195",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.57
+  },
+  {
+   "id": "V196",
+   "vrai": "commande",
+   "dit": "facture",
+   "score": 0.377
+  },
+  {
+   "id": "V197",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.576
+  },
+  {
+   "id": "V198",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.255
+  },
+  {
+   "id": "V199",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.248
+  },
+  {
+   "id": "V200",
+   "vrai": "technique",
+   "dit": "livraison",
+   "score": 0.289
+  },
+  {
+   "id": "V201",
+   "vrai": "facture",
+   "dit": "commande",
+   "score": 0.277
+  },
+  {
+   "id": "V202",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.698
+  },
+  {
+   "id": "V203",
+   "vrai": "facture",
+   "dit": "compte",
+   "score": 0.305
+  },
+  {
+   "id": "V204",
+   "vrai": "livraison",
+   "dit": "compte",
+   "score": 0.303
+  },
+  {
+   "id": "V205",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.837
+  },
+  {
+   "id": "V206",
+   "vrai": "commande",
+   "dit": "compte",
+   "score": 0.308
+  },
+  {
+   "id": "V207",
+   "vrai": "livraison",
+   "dit": "compte",
+   "score": 0.211
+  },
+  {
+   "id": "V208",
+   "vrai": "garantie",
+   "dit": "commande",
+   "score": 0.275
+  },
+  {
+   "id": "V209",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.332
+  },
+  {
+   "id": "V210",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.507
+  },
+  {
+   "id": "V211",
+   "vrai": "compte",
+   "dit": "technique",
+   "score": 0.3
+  },
+  {
+   "id": "V212",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.585
+  },
+  {
+   "id": "V213",
+   "vrai": "compte",
+   "dit": "garantie",
+   "score": 0.352
+  },
+  {
+   "id": "V214",
+   "vrai": "compte",
+   "dit": "technique",
+   "score": 0.329
+  },
+  {
+   "id": "V215",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.383
+  },
+  {
+   "id": "V216",
+   "vrai": "compte",
+   "dit": "facture",
+   "score": 0.24
+  },
+  {
+   "id": "V217",
+   "vrai": "compte",
+   "dit": "livraison",
+   "score": 0.333
+  },
+  {
+   "id": "V218",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.593
+  },
+  {
+   "id": "V219",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.64
+  },
+  {
+   "id": "V220",
+   "vrai": "commande",
+   "dit": "livraison",
+   "score": 0.334
+  },
+  {
+   "id": "V221",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.942
+  },
+  {
+   "id": "V222",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.581
+  },
+  {
+   "id": "V223",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.371
+  },
+  {
+   "id": "V224",
+   "vrai": "garantie",
+   "dit": "livraison",
+   "score": 0.454
+  },
+  {
+   "id": "V225",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.32
+  },
+  {
+   "id": "V226",
+   "vrai": "livraison",
+   "dit": "garantie",
+   "score": 0.691
+  },
+  {
+   "id": "V227",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.676
+  },
+  {
+   "id": "V228",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.414
+  },
+  {
+   "id": "V229",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.395
+  },
+  {
+   "id": "V230",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.831
+  },
+  {
+   "id": "V231",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.404
+  },
+  {
+   "id": "V232",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.315
+  },
+  {
+   "id": "V233",
+   "vrai": "compte",
+   "dit": "technique",
+   "score": 0.349
+  },
+  {
+   "id": "V234",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.301
+  },
+  {
+   "id": "V235",
+   "vrai": "facture",
+   "dit": "commande",
+   "score": 0.226
+  },
+  {
+   "id": "V236",
+   "vrai": "livraison",
+   "dit": "technique",
+   "score": 0.416
+  },
+  {
+   "id": "V237",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.439
+  },
+  {
+   "id": "V238",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.25
+  },
+  {
+   "id": "V239",
+   "vrai": "livraison",
+   "dit": "garantie",
+   "score": 0.409
+  },
+  {
+   "id": "V240",
+   "vrai": "compte",
+   "dit": "technique",
+   "score": 0.24
+  },
+  {
+   "id": "V241",
+   "vrai": "livraison",
+   "dit": "technique",
+   "score": 0.19
+  },
+  {
+   "id": "V242",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.589
+  },
+  {
+   "id": "V243",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.873
+  },
+  {
+   "id": "V244",
+   "vrai": "compte",
+   "dit": "livraison",
+   "score": 0.319
+  },
+  {
+   "id": "V245",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.294
+  },
+  {
+   "id": "V246",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.988
+  },
+  {
+   "id": "V247",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.978
+  },
+  {
+   "id": "V248",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.271
+  },
+  {
+   "id": "V249",
+   "vrai": "livraison",
+   "dit": "compte",
+   "score": 0.223
+  },
+  {
+   "id": "V250",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.193
+  },
+  {
+   "id": "V251",
+   "vrai": "commande",
+   "dit": "livraison",
+   "score": 0.395
+  },
+  {
+   "id": "V252",
+   "vrai": "compte",
+   "dit": "facture",
+   "score": 0.251
+  },
+  {
+   "id": "V253",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.648
+  },
+  {
+   "id": "V254",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.412
+  },
+  {
+   "id": "V255",
+   "vrai": "commande",
+   "dit": "facture",
+   "score": 0.254
+  },
+  {
+   "id": "V256",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.583
+  },
+  {
+   "id": "V257",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.587
+  },
+  {
+   "id": "V258",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.422
+  },
+  {
+   "id": "V259",
+   "vrai": "garantie",
+   "dit": "technique",
+   "score": 0.345
+  },
+  {
+   "id": "V260",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.235
+  },
+  {
+   "id": "V261",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.843
+  },
+  {
+   "id": "V262",
+   "vrai": "compte",
+   "dit": "commande",
+   "score": 0.412
+  },
+  {
+   "id": "V263",
+   "vrai": "facture",
+   "dit": "technique",
+   "score": 0.205
+  },
+  {
+   "id": "V264",
+   "vrai": "facture",
+   "dit": "garantie",
+   "score": 0.333
+  },
+  {
+   "id": "V265",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.218
+  },
+  {
+   "id": "V266",
+   "vrai": "facture",
+   "dit": "commande",
+   "score": 0.28
+  },
+  {
+   "id": "V267",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.388
+  },
+  {
+   "id": "V268",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.25
+  },
+  {
+   "id": "V269",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.418
+  },
+  {
+   "id": "V270",
+   "vrai": "facture",
+   "dit": "garantie",
+   "score": 0.205
+  },
+  {
+   "id": "V271",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.877
+  },
+  {
+   "id": "V272",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.337
+  },
+  {
+   "id": "V273",
+   "vrai": "livraison",
+   "dit": "technique",
+   "score": 0.272
+  },
+  {
+   "id": "V274",
+   "vrai": "livraison",
+   "dit": "compte",
+   "score": 0.23
+  },
+  {
+   "id": "V275",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.782
+  },
+  {
+   "id": "V276",
+   "vrai": "livraison",
+   "dit": "livraison",
+   "score": 0.301
+  },
+  {
+   "id": "V277",
+   "vrai": "commande",
+   "dit": "commande",
+   "score": 0.563
+  },
+  {
+   "id": "V278",
+   "vrai": "livraison",
+   "dit": "facture",
+   "score": 0.222
+  },
+  {
+   "id": "V279",
+   "vrai": "garantie",
+   "dit": "livraison",
+   "score": 0.645
+  },
+  {
+   "id": "V280",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.336
+  },
+  {
+   "id": "V281",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.34
+  },
+  {
+   "id": "V282",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.524
+  },
+  {
+   "id": "V283",
+   "vrai": "facture",
+   "dit": "livraison",
+   "score": 0.221
+  },
+  {
+   "id": "V284",
+   "vrai": "commande",
+   "dit": "technique",
+   "score": 0.264
+  },
+  {
+   "id": "V285",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.321
+  },
+  {
+   "id": "V286",
+   "vrai": "livraison",
+   "dit": "garantie",
+   "score": 0.603
+  },
+  {
+   "id": "V287",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.302
+  },
+  {
+   "id": "V288",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.563
+  },
+  {
+   "id": "V289",
+   "vrai": "facture",
+   "dit": "facture",
+   "score": 0.483
+  },
+  {
+   "id": "V290",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.267
+  },
+  {
+   "id": "V291",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.928
+  },
+  {
+   "id": "V292",
+   "vrai": "livraison",
+   "dit": "technique",
+   "score": 0.425
+  },
+  {
+   "id": "V293",
+   "vrai": "livraison",
+   "dit": "commande",
+   "score": 0.382
+  },
+  {
+   "id": "V294",
+   "vrai": "commande",
+   "dit": "compte",
+   "score": 0.378
+  },
+  {
+   "id": "V295",
+   "vrai": "facture",
+   "dit": "commande",
+   "score": 0.413
+  },
+  {
+   "id": "V296",
+   "vrai": "technique",
+   "dit": "technique",
+   "score": 0.356
+  },
+  {
+   "id": "V297",
+   "vrai": "commande",
+   "dit": "compte",
+   "score": 0.416
+  },
+  {
+   "id": "V298",
+   "vrai": "compte",
+   "dit": "compte",
+   "score": 0.387
+  },
+  {
+   "id": "V299",
+   "vrai": "garantie",
+   "dit": "garantie",
+   "score": 0.397
+  },
+  {
+   "id": "V300",
+   "vrai": "facture",
+   "dit": "livraison",
+   "score": 0.3
+  }
+ ]
+}
