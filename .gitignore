@@ -6,3 +6,5 @@ code-a-lire/
 temoin.txt
 aiguillage.db
 donnees/mes_reponses.json
+donnees/pretes/
+donnees/ecartees.jsonl
