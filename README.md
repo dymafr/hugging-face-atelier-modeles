@@ -38,6 +38,20 @@ Les décisions sont gardées dans `aiguillage.db`, avec le texte des messages. C
 
 Les tests se lancent avec `python -m pytest -q`.
 
+## Entraîner le modèle d'Aiguillage
+
+```bash
+python etapes/preparer.py
+python etapes/entrainer.py
+python etapes/mesurer_ajuste.py
+```
+
+Sur processeur, l'entraînement nous a pris de 10 à 32 minutes selon l'essai, et 4,3 Go de mémoire au plus fort.
+
+Après un arrêt, `python etapes/entrainer.py reprendre` repart du dernier point de reprise.
+
+Tout est rangé dans `modeles/`, que Git ignore. À la fin, ce dossier occupe 3 Go : deux points de reprise et le modèle. Gardez de la marge, car un nouveau point s'écrit avant que le plus ancien soit effacé.
+
 ## Le dossier essais
 
 `poids-recus.pt` est un fichier d'exercice, piégé et inoffensif, fabriqué pour la leçon : son chargement écrit un fichier `temoin.txt`, rien d'autre. Ne le chargez pas, analysez-le :
