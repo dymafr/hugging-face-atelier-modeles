@@ -1,0 +1,300 @@
+{"id": "V001", "texte": "Je n'arrive pas à ajouter une deuxième adresse de livraison dans mes réglages.", "service": "compte"}
+{"id": "V002", "texte": "Nous avons déménagé, mettez la nouvelle adresse sur notre fiche avant la prochaine facture.", "service": "compte"}
+{"id": "V003", "texte": "Je préfère attendre la nouvelle gamme, ne lancez pas la fabrication du chauffe-eau.", "service": "commande"}
+{"id": "V004", "texte": "Je veux que les factures partent à la comptabilité et plus à moi, à partir de maintenant.", "service": "compte"}
+{"id": "V005", "texte": "Merci de grouper mes commandes 48 260 et 48 263, c'est le même chantier.", "service": "commande"}
+{"id": "V006", "texte": "Je voudrais ouvrir un compte professionnel, quels papiers faut-il ?", "service": "compte"}
+{"id": "V007", "texte": "On m'a dit qu'il fallait un minimum de commande, c'est combien pour la robinetterie ?", "service": "commande"}
+{"id": "V008", "texte": "Comment tester le bloc gaz sans l'appareil de mesure ?", "service": "technique"}
+{"id": "V009", "texte": "Deux cartons sur cinq sont arrivés, les autres sont où ?", "service": "livraison"}
+{"id": "V010", "texte": "Appareil sous garantie : je dois l'envoyer ou vous passez le chercher ?", "service": "garantie"}
+{"id": "V011", "texte": "Un article de mon panier est marqué indisponible, il revient quand ? Sinon je prends l'équivalent.", "service": "commande"}
+{"id": "V012", "texte": "Où en est mon colis ? Le suivi n'a pas bougé depuis lundi.", "service": "livraison"}
+{"id": "V013", "texte": "Vous m'aviez dit mardi, on est jeudi.", "service": "livraison"}
+{"id": "V014", "texte": "Les droits de mon stagiaire expirent quand ?", "service": "compte"}
+{"id": "V015", "texte": "Prix par palette pour les panneaux de plancher chauffant ?", "service": "commande"}
+{"id": "V016", "texte": "Dans quel sens se monte le clapet ? La flèche n'est pas lisible.", "service": "technique"}
+{"id": "V017", "texte": "Votre expert dit que c'est l'installation, je ne suis pas d'accord, la pièce était défectueuse.", "service": "garantie"}
+{"id": "V018", "texte": "Commande passée il y a trois semaines, délai annoncé cinq jours. J'attends une explication.", "service": "livraison"}
+{"id": "V019", "texte": "Je vous ai envoyé un bon de commande vendredi, vous l'avez bien reçu ?", "service": "commande"}
+{"id": "V020", "texte": "Mes identifiants marchent sur l'ordinateur mais pas sur le téléphone.", "service": "compte"}
+{"id": "V021", "texte": "Est-ce que je peux couper la barre du sèche-serviettes à la bonne longueur ?", "service": "technique"}
+{"id": "V022", "texte": "L'ancien gérant reçoit encore nos messages, c'est gênant.", "service": "compte"}
+{"id": "V023", "texte": "Il est possible de décaler la livraison de jeudi à vendredi ? Le chantier est fermé.", "service": "livraison"}
+{"id": "V024", "texte": "Supprimez la ligne 3, le client fournit lui-même le mitigeur.", "service": "commande"}
+{"id": "V025", "texte": "Il y a une erreur de marchandise dans le lot de ce matin, rien ne correspond au bordereau.", "service": "livraison"}
+{"id": "V026", "texte": "Pouvez-vous me faire un devis pour quatre radiateurs acier 1000 par 600 ?", "service": "commande"}
+{"id": "V027", "texte": "Quelle différence entre les deux circulateurs de votre catalogue, à part le prix ?", "service": "technique"}
+{"id": "V028", "texte": "Peut-on brancher deux thermostats sur le même récepteur ?", "service": "technique"}
+{"id": "V029", "texte": "Le bon de livraison indique six vannes, il y en a quatre dans le carton.", "service": "livraison"}
+{"id": "V030", "texte": "Ma commande est passée en double, gardez-en une seule svp.", "service": "commande"}
+{"id": "V031", "texte": "Règlement effectué ce matin, référence du virement en pièce jointe.", "service": "facture"}
+{"id": "V032", "texte": "Quelles sont mes conditions de paiement ? Je voudrais passer à 45 jours.", "service": "compte"}
+{"id": "V033", "texte": "Votre pièce a cassé, la réparation m'a coûté une journée. Vous remplacez au moins la pièce ?", "service": "garantie"}
+{"id": "V034", "texte": "Votre service me menace d'un recouvrement pour 14 euros.", "service": "facture"}
+{"id": "V035", "texte": "Le prélèvement est passé deux fois sur mon compte bancaire.", "service": "facture"}
+{"id": "V036", "texte": "Vous m'avez confirmé 4 vannes, j'en avais demandé 14. À rectifier avant l'expédition.", "service": "commande"}
+{"id": "V037", "texte": "L'avoir est là, mais il ne couvre pas les frais de retour.", "service": "facture"}
+{"id": "V038", "texte": "Il me faudrait les conditions générales signées pour notre dossier.", "service": "compte"}
+{"id": "V039", "texte": "Colis revenu chez vous car adresse incomplète, merci de le renvoyer au plus vite.", "service": "livraison"}
+{"id": "V040", "texte": "J'ai oublié les joints dans ma commande de ce matin, vous pouvez les glisser dedans ?", "service": "commande"}
+{"id": "V041", "texte": "On peut mettre du glycol dans cette installation ?", "service": "technique"}
+{"id": "V042", "texte": "Quel entraxe pour ce modèle de radiateur ? La fiche ne le dit pas.", "service": "technique"}
+{"id": "V043", "texte": "Je souhaite commander une chaudière à condensation 24 kW, modèle déjà choisi avec votre technicien.", "service": "commande"}
+{"id": "V044", "texte": "Le bon de commande signé est en pièce jointe, avec le tampon cette fois.", "service": "commande"}
+{"id": "V045", "texte": "Bonjour, je dois combien exactement ? J'ai trois montants différents dans trois mails.", "service": "facture"}
+{"id": "V046", "texte": "L'emballage est intact mais il n'y a qu'un radiateur dedans au lieu de deux.", "service": "livraison"}
+{"id": "V047", "texte": "Le tube multicouche passe-t-il dans une dalle sans gaine ?", "service": "technique"}
+{"id": "V048", "texte": "Quelle distance minimum entre la ventouse et une fenêtre ?", "service": "technique"}
+{"id": "V049", "texte": "Vous avez livré le chantier voisin à notre place, ils ont signé.", "service": "livraison"}
+{"id": "V050", "texte": "Mon associé et moi partageons un identifiant, on en voudrait deux.", "service": "compte"}
+{"id": "V051", "texte": "Erreur d'expédition : je reçois un sèche-serviettes que je n'ai jamais commandé.", "service": "livraison"}
+{"id": "V052", "texte": "Quel est le débit maximum du mitigeur thermostatique ?", "service": "technique"}
+{"id": "V053", "texte": "Pouvez-vous m'envoyer un relevé de tout ce que je vous dois ?", "service": "facture"}
+{"id": "V054", "texte": "Où placer la sonde extérieure : au nord ou à l'est ?", "service": "technique"}
+{"id": "V055", "texte": "Il y a une ligne main-d'œuvre que je ne comprends pas.", "service": "facture"}
+{"id": "V056", "texte": "Peut-on déduire l'avoir de janvier de la prochaine échéance ?", "service": "facture"}
+{"id": "V057", "texte": "Est-ce que la carte relais est compatible avec l'ancienne régulation ?", "service": "technique"}
+{"id": "V058", "texte": "J'ai reçu des coudes de 20 alors que la facture et la commande disent 16.", "service": "livraison"}
+{"id": "V059", "texte": "Vous facturez des frais de port alors que je suis venu chercher au dépôt.", "service": "facture"}
+{"id": "V060", "texte": "Le débit tombe à l'étage quand le rez-de-chaussée tire, d'où ça vient ?", "service": "technique"}
+{"id": "V061", "texte": "Au bout de combien de temps la garantie s'arrête pour les pompes ?", "service": "garantie"}
+{"id": "V062", "texte": "Le client a changé d'avis sur la couleur des sèche-serviettes : blanc et non anthracite, si rien n'est lancé.", "service": "commande"}
+{"id": "V063", "texte": "Le montant ne correspond pas au devis : 1 240 euros au lieu de 1 090.", "service": "facture"}
+{"id": "V064", "texte": "La résistance a grillé, le ballon n'a même pas un an.", "service": "garantie"}
+{"id": "V065", "texte": "Merci de retirer Karim des contacts, il a quitté l'entreprise.", "service": "compte"}
+{"id": "V066", "texte": "Le numéro de série est effacé, comment faire valoir la garantie ?", "service": "garantie"}
+{"id": "V067", "texte": "Vous nous avez classés particuliers, nous sommes une entreprise.", "service": "compte"}
+{"id": "V068", "texte": "La vitre de l'insert est arrivée brisée.", "service": "livraison"}
+{"id": "V069", "texte": "Merci d'annuler la facture 2 230, la commande correspondante n'existe plus.", "service": "facture"}
+{"id": "V070", "texte": "Pouvez-vous me donner accès aux documents de l'année dernière ? Mon profil ne les montre pas.", "service": "compte"}
+{"id": "V071", "texte": "Le numéro de suivi que vous m'avez donné n'existe pas chez le transporteur.", "service": "livraison"}
+{"id": "V072", "texte": "Je peux garder l'ancien circulateur avec la nouvelle régulation ?", "service": "technique"}
+{"id": "V073", "texte": "La 48 299 est à dupliquer pour le deuxième appartement.", "service": "commande"}
+{"id": "V074", "texte": "Le sèche-serviettes ne chauffe plus, il a été posé au printemps.", "service": "garantie"}
+{"id": "V075", "texte": "La TVA est à 20 % alors que c'est une rénovation, il faut 10 %.", "service": "facture"}
+{"id": "V076", "texte": "Mon comptable demande un document qui prouve que le compte est soldé.", "service": "facture"}
+{"id": "V077", "texte": "Une vasque cassée dans le carton, j'ai mis une réserve sur le bon.", "service": "livraison"}
+{"id": "V078", "texte": "Le nom affiché sur notre espace est celui d'une autre société !", "service": "compte"}
+{"id": "V079", "texte": "Le groupe de sécurité goutte sans arrêt, il a trois semaines.", "service": "garantie"}
+{"id": "V080", "texte": "Bjr, 3 robinets équerre 1/2 + 3 flexibles, je passe les prendre a 14h", "service": "commande"}
+{"id": "V081", "texte": "La garantie étendue est sur la note alors que je l'avais refusée.", "service": "facture"}
+{"id": "V082", "texte": "Mon entreprise est passée de SARL à SAS, le SIRET ne change pas.", "service": "compte"}
+{"id": "V083", "texte": "Est-il encore temps d'ajouter deux vannes d'arrêt à la commande 48 230 ?", "service": "commande"}
+{"id": "V084", "texte": "Il faut signer où pour renouveler le contrat annuel ?", "service": "compte"}
+{"id": "V085", "texte": "Je reçois vos mails de promotion en triple, merci de m'en retirer.", "service": "compte"}
+{"id": "V086", "texte": "J'ai bien la facture mais pas la marchandise.", "service": "livraison"}
+{"id": "V087", "texte": "Quand arrive l'échéance de la facture 2 214 ? Je ne vois pas de date.", "service": "facture"}
+{"id": "V088", "texte": "La peinture du radiateur cloque après un hiver, c'est anormal.", "service": "garantie"}
+{"id": "V089", "texte": "Le total hors taxes est bon mais pas le total final.", "service": "facture"}
+{"id": "V090", "texte": "Combien de temps dure un échange ? Il fait 12 degrés dans la maison.", "service": "garantie"}
+{"id": "V091", "texte": "La commande d'hier doit être au nom du chantier des Tilleuls, pas de l'agence.", "service": "commande"}
+{"id": "V092", "texte": "Les numéros de bon ne figurent pas sur la note, impossible de rapprocher.", "service": "facture"}
+{"id": "V093", "texte": "Je souhaite recevoir les alertes par SMS au lieu du mail.", "service": "compte"}
+{"id": "V094", "texte": "La page de connexion tourne en boucle depuis ce matin.", "service": "compte"}
+{"id": "V095", "texte": "Je suis sur place, le voyant clignote deux fois en rouge, je fais quoi ?", "service": "technique"}
+{"id": "V096", "texte": "Je n'ai pas reçu de confirmation après avoir validé, ma commande est bien enregistrée ?", "service": "commande"}
+{"id": "V097", "texte": "Bjr koi comme pate pour le raccord gaz, filasse ou resine ?", "service": "technique"}
+{"id": "V098", "texte": "Combien de radiateurs au plus sur une boucle monotube ?", "service": "technique"}
+{"id": "V099", "texte": "Toujours pas de réponse à ma demande d'échange du 8, le client est sans eau chaude.", "service": "garantie"}
+{"id": "V100", "texte": "La pièce de remplacement que vous m'avez envoyée est elle aussi défectueuse.", "service": "garantie"}
+{"id": "V101", "texte": "La poignée de la vanne m'est restée dans la main, achetée le mois dernier.", "service": "garantie"}
+{"id": "V102", "texte": "Mes joints sont partis en lettre simple, introuvables.", "service": "livraison"}
+{"id": "V103", "texte": "Notre société a été rachetée, comment fusionner les deux comptes ?", "service": "compte"}
+{"id": "V104", "texte": "Votre relance est arrivée après mon paiement, merci de vérifier.", "service": "facture"}
+{"id": "V105", "texte": "La carte de régulation posée en novembre affiche un défaut de sonde, j'ai changé la sonde, rien n'y fait.", "service": "garantie"}
+{"id": "V106", "texte": "Pouvez-vous passer notre fiche en tarif grossiste ? Nous dépassons le seuil.", "service": "compte"}
+{"id": "V107", "texte": "Mon tarif professionnel n'apparaît plus quand je me connecte.", "service": "compte"}
+{"id": "V108", "texte": "J'ai perdu tous mes papiers de l'an dernier, je peux récupérer les factures ?", "service": "facture"}
+{"id": "V109", "texte": "Quel est mon numéro de client ?", "service": "compte"}
+{"id": "V110", "texte": "J'ai de l'air dans les radiateurs toutes les semaines, par où commencer ?", "service": "technique"}
+{"id": "V111", "texte": "J'ai changé d'avis pour le receveur, prenez le 90 par 120.", "service": "commande"}
+{"id": "V112", "texte": "Comment purger le circuit quand il n'y a pas de purgeur en haut ?", "service": "technique"}
+{"id": "V113", "texte": "Peut-on poser un ballon horizontal à la verticale ?", "service": "technique"}
+{"id": "V114", "texte": "L'adoucisseur ne se régénère plus, moins d'un an d'usage.", "service": "garantie"}
+{"id": "V115", "texte": "Bjr la fact 2198 est fausse, 6 vannes comptées pour 4, merci de refaire", "service": "facture"}
+{"id": "V116", "texte": "On m'a remboursé, mais pas la totalité.", "service": "facture"}
+{"id": "V117", "texte": "La palette était ouverte, impossible de dire ce qui manque avant d'avoir tout compté.", "service": "livraison"}
+{"id": "V118", "texte": "Quel écart entre les tubes pour un plancher sous carrelage ?", "service": "technique"}
+{"id": "V119", "texte": "Pas besoin de la pompe finalement, le reste de la commande ne change pas.", "service": "commande"}
+{"id": "V120", "texte": "J'ai signé le bon sans vérifier, il manque les fixations.", "service": "livraison"}
+{"id": "V121", "texte": "Votre lettre parle d'un impayé de 312 euros, je ne vois pas à quoi ça correspond.", "service": "facture"}
+{"id": "V122", "texte": "Mettez-moi de côté le dernier ballon en promo.", "service": "commande"}
+{"id": "V123", "texte": "Moteur de volet de ventilation bloqué, il a six mois. Vous le reprenez ?", "service": "garantie"}
+{"id": "V124", "texte": "Votre site refuse la quantité 150 pour les colliers, je peux la passer par vous ?", "service": "commande"}
+{"id": "V125", "texte": "Quel couple de serrage pour les raccords à sertir ?", "service": "technique"}
+{"id": "V126", "texte": "Bjr, tjs rien reçu pour les 4 radiateurs commandés le 3. Vous avez une date svp ?", "service": "livraison"}
+{"id": "V127", "texte": "Il me faut quelle puissance pour chauffer 120 m² mal isolés ?", "service": "technique"}
+{"id": "V128", "texte": "Le tube est arrivé plié en deux, inutilisable.", "service": "livraison"}
+{"id": "V129", "texte": "Comment on passe le thermostat en mode installateur ?", "service": "technique"}
+{"id": "V130", "texte": "Je veux le détail du total, on ne voit qu'un forfait.", "service": "facture"}
+{"id": "V131", "texte": "Mon client a acheté la maison avec la chaudière, la garantie le suit ?", "service": "garantie"}
+{"id": "V132", "texte": "Facture reçue pour une commande annulée la semaine dernière, c'est une erreur ?", "service": "facture"}
+{"id": "V133", "texte": "Le corps de chauffe est fissuré, chaudière de trois ans.", "service": "garantie"}
+{"id": "V134", "texte": "L'acompte de 500 euros n'est pas déduit du solde.", "service": "facture"}
+{"id": "V135", "texte": "Vous me demandez la preuve d'achat, je n'ai plus que le bon de livraison. Ça suffit ?", "service": "garantie"}
+{"id": "V136", "texte": "Je voudrais une copie de toutes les données que vous avez sur moi.", "service": "compte"}
+{"id": "V137", "texte": "Quel diamètre pour alimenter douze radiateurs depuis la chaufferie ?", "service": "technique"}
+{"id": "V138", "texte": "La pompe tourne à l'envers après le branchement en triphasé, j'inverse deux fils ?", "service": "technique"}
+{"id": "V139", "texte": "On annule tout, le client a signé ailleurs.", "service": "commande"}
+{"id": "V140", "texte": "Le régulateur affiche E4 et ne repart plus, matériel de l'an dernier.", "service": "garantie"}
+{"id": "V141", "texte": "On nous livre toujours chez l'ancien locataire malgré l'adresse du bon.", "service": "livraison"}
+{"id": "V142", "texte": "J'ai payé la livraison express et le colis est venu en retard, je demande le remboursement du supplément.", "service": "facture"}
+{"id": "V143", "texte": "Je cherche un modèle équivalent à celui que vous ne faites plus, et je passe commande dans la foulée.", "service": "commande"}
+{"id": "V144", "texte": "La cartouche a tenu un mois. La précédente aussi.", "service": "garantie"}
+{"id": "V145", "texte": "Est-il possible de payer en deux fois ? Le mois est difficile.", "service": "facture"}
+{"id": "V146", "texte": "Avant de payer, je veux être sûr que la remise de fin d'année est comptée.", "service": "facture"}
+{"id": "V147", "texte": "Il faudrait la même facture, mais datée de décembre.", "service": "facture"}
+{"id": "V148", "texte": "Pouvez-vous me chiffrer le remplacement complet, chaudière plus ballon plus régulation ?", "service": "commande"}
+{"id": "V149", "texte": "La sonde extérieure donne moins quarante, elle vient d'être posée et je l'ai achetée chez vous.", "service": "garantie"}
+{"id": "V150", "texte": "Le nouveau RIB de l'entreprise est à enregistrer pour les prélèvements.", "service": "compte"}
+{"id": "V151", "texte": "Le portail est en anglais depuis la mise à jour, comment revenir en français ?", "service": "compte"}
+{"id": "V152", "texte": "J'ai renvoyé la pompe en panne il y a quinze jours, qu'a donné l'expertise ?", "service": "garantie"}
+{"id": "V153", "texte": "Vos tés sont-ils utilisables en eau potable ?", "service": "technique"}
+{"id": "V154", "texte": "Le bloc gaz a été changé en atelier et la panne revient.", "service": "garantie"}
+{"id": "V155", "texte": "La vanne trois voies fait du bruit quand elle bascule, c'est un réglage ?", "service": "technique"}
+{"id": "V156", "texte": "Je conteste les pénalités de retard, le règlement est parti à temps.", "service": "facture"}
+{"id": "V157", "texte": "La télécommande ne répond plus, je l'ai depuis février.", "service": "garantie"}
+{"id": "V158", "texte": "Mon client veut piloter le chauffage avec son téléphone, que faut-il ajouter ?", "service": "technique"}
+{"id": "V159", "texte": "Quelle température maximum supporte le PER ?", "service": "technique"}
+{"id": "V160", "texte": "On attend la chaudière depuis huit heures, le client a posé sa journée. Elle arrive oui ou non ?", "service": "livraison"}
+{"id": "V161", "texte": "Remplacez le mitigeur chromé par le noir mat dans ma commande d'hier, je paierai la différence.", "service": "commande"}
+{"id": "V162", "texte": "Je remplace une chaudière de 1998, le conduit actuel peut servir ?", "service": "technique"}
+{"id": "V163", "texte": "Vous avez appliqué l'éco-participation deux fois.", "service": "facture"}
+{"id": "V164", "texte": "Chaudière installée en septembre, déjà en panne trois fois.", "service": "garantie"}
+{"id": "V165", "texte": "Même panne que la dernière fois, sur l'appareil neuf que vous m'aviez donné en échange.", "service": "garantie"}
+{"id": "V166", "texte": "Bon pour accord sur le devis 7 712, vous pouvez lancer.", "service": "commande"}
+{"id": "V167", "texte": "Il me manque un prix sur le devis : la vanne trois voies est à zéro.", "service": "commande"}
+{"id": "V168", "texte": "Le remplacement du circulateur demande-t-il de vidanger tout le circuit ?", "service": "technique"}
+{"id": "V169", "texte": "Trois têtes thermostatiques sur dix sont bloquées, même lot, même date.", "service": "garantie"}
+{"id": "V170", "texte": "Votre commercial devait me rappeler avec un prix pour les pompes à chaleur, toujours rien.", "service": "commande"}
+{"id": "V171", "texte": "Le site me dit que mon adresse mail est déjà utilisée.", "service": "compte"}
+{"id": "V172", "texte": "Le devis 7 698 expire vendredi, pouvez-vous le prolonger d'une semaine ?", "service": "commande"}
+{"id": "V173", "texte": "Comment donner à mon associé le droit de valider les commandes ?", "service": "compte"}
+{"id": "V174", "texte": "J'hésite entre un 200 et un 300 litres pour cinq personnes.", "service": "technique"}
+{"id": "V175", "texte": "Quelle remise ai-je sur la robinetterie avec mon contrat ?", "service": "compte"}
+{"id": "V176", "texte": "L'écran du boîtier est devenu illisible, acheté il y a huit mois.", "service": "garantie"}
+{"id": "V177", "texte": "Mettez à jour notre adresse mail, l'ancienne ne marche plus.", "service": "compte"}
+{"id": "V178", "texte": "Je n'ai pas été prévenu : ma chaudière est-elle toujours couverte cette année ?", "service": "garantie"}
+{"id": "V179", "texte": "Le geste commercial promis pour le retard n'a pas été déduit.", "service": "facture"}
+{"id": "V180", "texte": "La garantie est refusée parce que je n'ai pas enregistré l'appareil, c'est écrit où ?", "service": "garantie"}
+{"id": "V181", "texte": "Quand partira le reliquat de la commande 48 190 ?", "service": "livraison"}
+{"id": "V182", "texte": "Le ventilateur frotte contre la grille depuis le premier jour, l'appareil est neuf.", "service": "garantie"}
+{"id": "V183", "texte": "J'ai oublié mon mot de passe et le lien de réinitialisation n'arrive pas.", "service": "compte"}
+{"id": "V184", "texte": "Reçu ce jour : 3 colis sur 4, le chauffeur dit que le dernier est resté au quai.", "service": "livraison"}
+{"id": "V185", "texte": "Le thermostat s'éteint tout seul depuis hier, acheté en décembre.", "service": "garantie"}
+{"id": "V186", "texte": "Nous équipons un plancher chauffant de 90 m² en deux boucles. Quel circulateur conseillez-vous ?", "service": "technique"}
+{"id": "V187", "texte": "Livraison partielle sans prévenir : j'avais demandé tout en une fois.", "service": "livraison"}
+{"id": "V188", "texte": "Le transporteur dit qu'il est passé, personne ne l'a vu et on était deux sur place.", "service": "livraison"}
+{"id": "V189", "texte": "Vous faites le vase d'expansion de 50 litres ? Je ne le trouve pas en ligne, j'en voudrais un.", "service": "commande"}
+{"id": "V190", "texte": "Pouvez-vous mettre deux adresses de dépôt par défaut, une par agence ?", "service": "compte"}
+{"id": "V191", "texte": "Je n'arrive pas à finaliser mon panier, pouvez-vous enregistrer la commande pour moi ? Liste jointe.", "service": "commande"}
+{"id": "V192", "texte": "Je suis absent demain, laissez la livraison chez le gardien.", "service": "livraison"}
+{"id": "V193", "texte": "Pas de nouvelles de ma livraison, et au téléphone ça sonne dans le vide.", "service": "livraison"}
+{"id": "V194", "texte": "Le ballon met six heures à chauffer, c'est normal pour cette puissance ?", "service": "technique"}
+{"id": "V195", "texte": "Ma pression descend de 0,3 bar par jour, je cherche où ?", "service": "technique"}
+{"id": "V196", "texte": "Peut-on revenir sur la remise du devis ? J'ai une offre moins chère à côté.", "service": "commande"}
+{"id": "V197", "texte": "Je peux raccorder cette vanne sur du tube de 22 sans réduction ?", "service": "technique"}
+{"id": "V198", "texte": "Notre numéro de TVA est faux dans vos fichiers.", "service": "compte"}
+{"id": "V199", "texte": "Le prix du catalogue est de 89 euros, vous en avez pris 98.", "service": "facture"}
+{"id": "V200", "texte": "Avez-vous une fiche avec les pertes de charge de ce collecteur ?", "service": "technique"}
+{"id": "V201", "texte": "Je n'ai pas eu de facture pour le retrait du 12.", "service": "facture"}
+{"id": "V202", "texte": "Je vois expédié depuis dix jours, un colis peut-il se perdre ?", "service": "livraison"}
+{"id": "V203", "texte": "Avez-vous bien reçu mon chèque ?", "service": "facture"}
+{"id": "V204", "texte": "Le colis indique livré mais je n'ai rien.", "service": "livraison"}
+{"id": "V205", "texte": "Le mélangeur garanti dix ans est introuvable, vous proposez quoi à la place ?", "service": "garantie"}
+{"id": "V206", "texte": "Ci-joint la liste pour la salle de bains de Mme B., tout en une fois, merci.", "service": "commande"}
+{"id": "V207", "texte": "La commande 48 213 est arrivée ce matin mais il manque un circulateur sur les trois.", "service": "livraison"}
+{"id": "V208", "texte": "Est-ce que la main-d'œuvre est couverte si je change la pompe moi-même ?", "service": "garantie"}
+{"id": "V209", "texte": "Nous avons besoin de trente radiateurs échelonnés sur trois mois, comment on s'organise pour la commande ?", "service": "commande"}
+{"id": "V210", "texte": "Je n'arrive pas à appairer la télécommande avec la chaudière.", "service": "technique"}
+{"id": "V211", "texte": "Le compte est bloqué après trois essais, pouvez-vous le débloquer ?", "service": "compte"}
+{"id": "V212", "texte": "Le nom de la société est mal écrit sur la facture, mon comptable la refuse.", "service": "facture"}
+{"id": "V213", "texte": "Le code reçu par SMS part sur l'ancien téléphone.", "service": "compte"}
+{"id": "V214", "texte": "Merci de fermer notre compte, nous cessons l'activité.", "service": "compte"}
+{"id": "V215", "texte": "Le poids annoncé est de 90 kilos, vous prévoyez deux personnes pour décharger ?", "service": "livraison"}
+{"id": "V216", "texte": "Peut-on limiter les achats de nos apprentis à 200 euros sur le site ?", "service": "compte"}
+{"id": "V217", "texte": "On peut avoir un plafond d'encours plus élevé pour la saison ?", "service": "compte"}
+{"id": "V218", "texte": "À quelle pression faut-il gonfler le vase d'expansion pour une maison de deux étages ?", "service": "technique"}
+{"id": "V219", "texte": "Pouvez-vous séparer les deux chantiers, une facture pour chacun ?", "service": "facture"}
+{"id": "V220", "texte": "J'ai validé trop vite, je voulais des coudes de 16 et pas de 20. On peut corriger avant que ça parte ?", "service": "commande"}
+{"id": "V221", "texte": "On me réclame une facture que j'ai déjà réglée par virement le 5.", "service": "facture"}
+{"id": "V222", "texte": "Faut-il un disjoncteur dédié pour le chauffe-eau de 300 litres ?", "service": "technique"}
+{"id": "V223", "texte": "Bonjour, svp le colis de la semaine derniere il est ou, merci", "service": "livraison"}
+{"id": "V224", "texte": "Fuite sur la soudure du collecteur, défaut de fabrication évident.", "service": "garantie"}
+{"id": "V225", "texte": "Avez-vous encore des ballons de 200 litres en stock ? J'en prends deux si oui.", "service": "commande"}
+{"id": "V226", "texte": "Radiateur rayé à l'ouverture, encore sous film. Je le garde ou vous le reprenez ?", "service": "livraison"}
+{"id": "V227", "texte": "Je veux désactiver le prélèvement automatique et revenir au virement.", "service": "compte"}
+{"id": "V228", "texte": "Reliquat : laissez tomber les deux coudes en rupture, je les prends ailleurs.", "service": "commande"}
+{"id": "V229", "texte": "Le vase d'expansion est percé d'origine, on l'a vu à la mise en eau.", "service": "garantie"}
+{"id": "V230", "texte": "Le chantier est payé par le propriétaire, pouvez-vous refaire la facture à son nom ?", "service": "facture"}
+{"id": "V231", "texte": "La pompe à chaleur se met en dégivrage toutes les vingt minutes, quel paramètre toucher ?", "service": "technique"}
+{"id": "V232", "texte": "Merci de passer la 48 310 en express, je paie le supplément.", "service": "commande"}
+{"id": "V233", "texte": "Peut-on créer un accès en lecture seule pour notre comptable ?", "service": "compte"}
+{"id": "V234", "texte": "Bjr la pompe acheté en mai est morte, je fais comment pour l'echange svp", "service": "garantie"}
+{"id": "V235", "texte": "Où en est mon remboursement pour le ballon renvoyé ?", "service": "facture"}
+{"id": "V236", "texte": "Qui prévenir quand le camion est en retard ? J'ai une grue louée à l'heure.", "service": "livraison"}
+{"id": "V237", "texte": "À quelle hauteur poser le receveur pour garder la pente ?", "service": "technique"}
+{"id": "V238", "texte": "Le créneau de 8 h à 18 h n'est pas tenable, pouvez-vous préciser ?", "service": "livraison"}
+{"id": "V239", "texte": "Le receveur est fendu dans l'angle, sûrement pendant le transport.", "service": "livraison"}
+{"id": "V240", "texte": "Une collègue nous a rejoints lundi. Pouvez-vous lui ouvrir un accès ?", "service": "compte"}
+{"id": "V241", "texte": "Encore un retard. C'est la troisième fois ce mois-ci.", "service": "livraison"}
+{"id": "V242", "texte": "Je veux faire jouer la garantie sur le détendeur, voici les photos et le numéro de série.", "service": "garantie"}
+{"id": "V243", "texte": "Bruit très fort dans la pompe à chaleur depuis la mise en service, je demande un remplacement.", "service": "garantie"}
+{"id": "V244", "texte": "Notre raison sociale change au premier mars, que faut-il vous envoyer ?", "service": "compte"}
+{"id": "V245", "texte": "Notre contact habituel ne répond plus, vers qui se tourner ?", "service": "compte"}
+{"id": "V246", "texte": "Un mitigeur acheté chez vous en octobre fuit à la cartouche. Il est encore sous garantie.", "service": "garantie"}
+{"id": "V247", "texte": "Le ballon perce au bout de deux ans alors que la cuve est garantie cinq ans.", "service": "garantie"}
+{"id": "V248", "texte": "Le bouton de réinitialisation est où sur ce modèle ?", "service": "technique"}
+{"id": "V249", "texte": "Mon client me demande tous les jours, je lui dis quoi pour la date ?", "service": "livraison"}
+{"id": "V250", "texte": "Je n'ai plus accès à l'historique, seulement aux trois derniers mois.", "service": "compte"}
+{"id": "V251", "texte": "Combien pour cinquante mètres de tube multicouche isolé en 20 ?", "service": "commande"}
+{"id": "V252", "texte": "Je suis passé auto-entrepreneur, mon ancien compte reste valable ?", "service": "compte"}
+{"id": "V253", "texte": "Est-ce que je peux encore modifier la hauteur des radiateurs, la fabrication a commencé ?", "service": "commande"}
+{"id": "V254", "texte": "Faut-il un pot à boue avec ce type de chaudière ?", "service": "technique"}
+{"id": "V255", "texte": "On vous prend le lot de douze si vous tenez le tarif du salon.", "service": "commande"}
+{"id": "V256", "texte": "Je dois changer la cartouche, il faut couper l'eau générale ou il y a un arrêt sur le mitigeur ?", "service": "technique"}
+{"id": "V257", "texte": "Robinet qui grippe au bout de cinq semaines, je n'en veux pas un autre identique.", "service": "garantie"}
+{"id": "V258", "texte": "Quel est votre délai si je commande aujourd'hui une pompe de relevage ?", "service": "commande"}
+{"id": "V259", "texte": "Le circulateur a lâché au bout de quatre mois, comment obtenir l'échange ?", "service": "garantie"}
+{"id": "V260", "texte": "On m'a parlé d'un rappel sur ces vannes, les miennes sont concernées ?", "service": "garantie"}
+{"id": "V261", "texte": "Pouvez-vous me renvoyer la facture de janvier ? Notre comptable clôture vendredi.", "service": "facture"}
+{"id": "V262", "texte": "Changez le destinataire des confirmations : c'est Sonia qui suit les achats désormais.", "service": "compte"}
+{"id": "V263", "texte": "Vous m'avez compté trois circulateurs, je n'en ai reçu et gardé que deux.", "service": "facture"}
+{"id": "V264", "texte": "J'ai rendu deux thermostats le 20 janvier, le retour est accepté mais je n'ai jamais eu l'avoir.", "service": "facture"}
+{"id": "V265", "texte": "Le fabricant me renvoie vers vous pour la prise en charge.", "service": "garantie"}
+{"id": "V266", "texte": "Trop-perçu de 60 euros sur mon dernier chèque, vous le gardez pour la suite ?", "service": "facture"}
+{"id": "V267", "texte": "Vous livrez en Corse ? Ma commande est validée mais aucune date ne s'affiche.", "service": "livraison"}
+{"id": "V268", "texte": "Le retrait était annoncé prêt, je suis au dépôt et il n'y a rien à mon nom.", "service": "livraison"}
+{"id": "V269", "texte": "Nos trois agences ont chacune un compte, on préfère un seul avec trois adresses.", "service": "compte"}
+{"id": "V270", "texte": "Il me faut un duplicata avec le numéro de chantier dessus.", "service": "facture"}
+{"id": "V271", "texte": "Le chantier est reporté à l'automne, merci d'annuler la commande 48 177.", "service": "commande"}
+{"id": "V272", "texte": "Bonjour, je voudrais commander douze têtes thermostatiques et six tés de réglage, à retirer au dépôt jeudi.", "service": "commande"}
+{"id": "V273", "texte": "Le livreur a déposé le ballon sur le trottoir et il est reparti. Je ne peux pas le monter seul.", "service": "livraison"}
+{"id": "V274", "texte": "Pouvez-vous demander au transporteur de m'appeler une heure avant ?", "service": "livraison"}
+{"id": "V275", "texte": "Il faut quel sel et à quelle dureté régler l'adoucisseur ?", "service": "technique"}
+{"id": "V276", "texte": "Peut-on livrer avant sept heures ? Après, la rue est piétonne.", "service": "livraison"}
+{"id": "V277", "texte": "Je voudrais renouveler ma commande de sel pour adoucisseur, vingt sacs.", "service": "commande"}
+{"id": "V278", "texte": "La livraison était prévue avec déchargement, le chauffeur a refusé de descendre du camion.", "service": "livraison"}
+{"id": "V279", "texte": "Le client a jeté l'emballage, la reprise du radiateur défectueux est quand même possible ?", "service": "garantie"}
+{"id": "V280", "texte": "J'ai refusé la palette, elle penchait. Quand repassez-vous ?", "service": "livraison"}
+{"id": "V281", "texte": "Je reçois encore des relances alors que tout est payé depuis un mois.", "service": "facture"}
+{"id": "V282", "texte": "Comment régler la loi d'eau pour un plancher et des radiateurs sur la même chaudière ?", "service": "technique"}
+{"id": "V283", "texte": "La remise de 12 % prévue n'apparaît pas sur le dernier document.", "service": "facture"}
+{"id": "V284", "texte": "Finalement on en prend dix au lieu de six, mêmes références.", "service": "commande"}
+{"id": "V285", "texte": "Pourquoi me demande-t-on une nouvelle pièce d'identité ?", "service": "compte"}
+{"id": "V286", "texte": "Le ballon livré ce matin a reçu un choc, la jaquette est enfoncée sur toute la hauteur.", "service": "livraison"}
+{"id": "V287", "texte": "Je n'ai jamais demandé ce compte, qui l'a créé ?", "service": "compte"}
+{"id": "V288", "texte": "Appareil revenu de réparation sans que rien n'ait changé.", "service": "garantie"}
+{"id": "V289", "texte": "Vous m'avez facturé un modèle plus cher que celui que j'ai posé.", "service": "facture"}
+{"id": "V290", "texte": "Quelle pièce relie l'ancien filetage au nouveau raccord ?", "service": "technique"}
+{"id": "V291", "texte": "Le chauffe-eau disjoncte depuis Noël, posé en juin par mes soins.", "service": "garantie"}
+{"id": "V292", "texte": "Le chauffeur ne peut pas entrer dans la rue avec le camion, il faut un hayon plus petit.", "service": "livraison"}
+{"id": "V293", "texte": "On a reçu deux fois le même colis, comment vous rendre le second ?", "service": "livraison"}
+{"id": "V294", "texte": "Commande urgente : deux sondes extérieures et une carte relais, départ ce soir si c'est faisable.", "service": "commande"}
+{"id": "V295", "texte": "Pouvez-vous repousser l'échéance de fin de mois au 15 ?", "service": "facture"}
+{"id": "V296", "texte": "Le joint fourni est plat ou conique ? Je crois m'être trompé au montage.", "service": "technique"}
+{"id": "V297", "texte": "C'est pour réserver trois circulateurs, je confirme la quantité demain matin.", "service": "commande"}
+{"id": "V298", "texte": "Bjr chgt de numero de tel pour la ste, le nouveau est en signature", "service": "compte"}
+{"id": "V299", "texte": "Le flexible a éclaté cette nuit, il datait de l'été. Dégât des eaux chez le client.", "service": "garantie"}
+{"id": "V300", "texte": "La caution de la palette n'a pas été rendue.", "service": "facture"}

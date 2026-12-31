@@ -1,0 +1,22 @@
+{
+ "A01": {"service": "livraison", "regle": 1},
+ "A02": {"service": "commande", "regle": 2},
+ "A03": {"service": "livraison", "regle": 2},
+ "A04": {"service": "livraison", "regle": 3},
+ "A05": {"service": "garantie", "regle": 3},
+ "A06": {"service": "technique", "regle": 4},
+ "A07": {"service": "garantie", "regle": 4},
+ "A08": {"service": "commande", "regle": 5},
+ "A09": {"service": "facture", "regle": 5},
+ "A10": {"service": "compte", "regle": 5},
+ "A11": {"service": "livraison", "regle": 6},
+ "A12": {"service": "facture", "regle": 6},
+ "A13": {"service": "facture", "regle": 5},
+ "A14": {"service": "compte", "regle": 5},
+ "A15": {"service": "compte", "regle": 5},
+ "A16": {"service": "commande", "regle": 2},
+ "A17": {"service": "compte", "regle": 1},
+ "A18": {"service": "technique", "regle": 4},
+ "A19": {"service": "facture", "regle": 1},
+ "A20": {"service": "livraison", "regle": 2}
+}
