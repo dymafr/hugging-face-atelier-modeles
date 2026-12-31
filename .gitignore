@@ -4,3 +4,5 @@ modeles/
 .gradio/
 code-a-lire/
 temoin.txt
+aiguillage.db
+donnees/mes_reponses.json
