@@ -41,16 +41,29 @@ Les tests se lancent avec `python -m pytest -q`.
 ## Entraîner le modèle d'Aiguillage
 
 ```bash
-python etapes/preparer.py
+python etapes/separer.py client
 python etapes/entrainer.py
 python etapes/mesurer_ajuste.py
 ```
 
-Sur processeur, l'entraînement nous a pris de 10 à 32 minutes selon l'essai, et 4,3 Go de mémoire au plus fort.
+`separer.py` nettoie les demandes, puis met des clients entiers de côté.
+
+Sur processeur, l'entraînement nous a pris de 10 à 32 minutes selon l'essai, et 4,3 Go de mémoire au plus fort avec les demandes du chapitre 6, plus longues.
 
 Après un arrêt, `python etapes/entrainer.py reprendre` repart du dernier point de reprise.
 
 Tout est rangé dans `modeles/`, que Git ignore. À la fin, ce dossier occupe 3 Go : deux points de reprise et le modèle. Gardez de la marge, car un nouveau point s'écrit avant que le plus ancien soit effacé.
+
+## Masquer les données personnelles
+
+```bash
+python etapes/compter_noms.py
+python etapes/masquer_fichier.py
+```
+
+Le premier programme compte les noms oubliés et les mots masqués à tort, sur cent demandes relues. Le second masque tout le fichier, en un peu plus de deux minutes sur un processeur à quatre cœurs. Le premier lancement télécharge le modèle qui repère les noms.
+
+Le résultat, `donnees/masquees.jsonl`, est ignoré par Git : masqué ne veut pas dire anonyme. Relisez-le avant de le partager.
 
 ## Le dossier essais
 
