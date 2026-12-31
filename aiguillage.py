@@ -16,6 +16,7 @@ SERVICES = {
 }
 PHRASE = "Cette demande concerne {}."
 MAX_JETONS = 480
+SEUIL = 0.5  # en dessous, une personne relit
 
 tokenizer = AutoTokenizer.from_pretrained(NOM, revision=VERSION)
 modele = AutoModelForSequenceClassification.from_pretrained(NOM, revision=VERSION, dtype=torch.float32).eval()
@@ -27,6 +28,7 @@ class Reponse:
     service: str | None
     score: float
     motif: str = ""
+    proches: tuple = ()
 
 
 def refuser(demande):
@@ -53,8 +55,11 @@ def noter(demandes, lot=6):
 
 
 def meilleure(scores):
-    """Le service au plus grand score."""
-    return Reponse(list(SERVICES)[scores.index(max(scores))], max(scores))
+    """Le service au plus grand score, ou aucun s'il reste sous le seuil."""
+    premier, second = sorted(zip(scores, SERVICES), reverse=True)[:2]
+    if premier[0] < SEUIL:
+        return Reponse(None, premier[0], "sous le seuil", (premier[1], second[1]))
+    return Reponse(premier[1], premier[0])
 
 
 def classer(demandes):
