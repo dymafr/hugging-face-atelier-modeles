@@ -26,6 +26,18 @@ python page.py
 
 Le premier lancement télécharge le modèle, environ 560 Mo.
 
+## L'écran Aiguillage
+
+```bash
+python application.py
+```
+
+Ouvrez ensuite `http://127.0.0.1:7860`. Le premier lancement télécharge le second modèle.
+
+Les décisions sont gardées dans `aiguillage.db`, avec le texte des messages. Ce fichier reste sur votre ordinateur : Git l'ignore.
+
+Les tests se lancent avec `python -m pytest -q`.
+
 ## Le dossier essais
 
 `poids-recus.pt` est un fichier d'exercice, piégé et inoffensif, fabriqué pour la leçon : son chargement écrit un fichier `temoin.txt`, rien d'autre. Ne le chargez pas, analysez-le :
