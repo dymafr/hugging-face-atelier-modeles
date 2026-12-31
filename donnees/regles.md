@@ -15,3 +15,4 @@
 4. Une question de choix ou de réglage : technique. Un appareil qui ne marche plus : garantie.
 5. Un prix avant l'achat : commande. Une somme demandée ou rendue : facture. Une condition pour tous les achats : compte.
 6. Deux attentes : celle qui bloque le chantier. Sinon, la première.
+7. Une question sur la garantie, ou une pièce attendue sous garantie : garantie, même sans panne. Mais abîmé à l'arrivée : règle 3.

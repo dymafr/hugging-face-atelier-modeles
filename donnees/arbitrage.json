@@ -1,0 +1,9 @@
+{
+ "B1129": {"service": "garantie", "regle": 7},
+ "B1864": {"service": "garantie", "regle": 7},
+ "B2096": {"service": "garantie", "regle": 7},
+ "B1714": {"service": "garantie", "regle": 7},
+ "B0154": {"service": "livraison", "regle": 3},
+ "B0863": {"service": "facture", "regle": 5},
+ "B1222": {"service": "garantie", "regle": 7}
+}
