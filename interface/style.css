@@ -1,0 +1,71 @@
+/* Écran Aiguillage. Tout est rangé sous #ecran : le style de Gradio ne le touche pas. */
+@font-face { font-family: "Public Sans"; src: url("/gradio_api/file=interface/public-sans.woff2") format("woff2"); font-weight: 100 900; }
+body, .gradio-container { background: #fff !important; }
+/* Ces trois lignes visent l'intérieur de Gradio : à revoir si sa version change. */
+.gradio-container :is(.app, .wrap, main) { max-width: none !important; margin: 0 !important; padding: 0 !important; }
+#ecran > .html-container { padding: 0 !important; }
+footer { display: none !important; }
+#ecran {
+  --encre: #17181c; --texte2: #565a63; --filet: #e4e5e9; --filet2: #cdd0d6; --gris: #f6f6f8; --gris2: #ededf0;
+  --vert: #12683d; --rouge: #b3211b; --accent: #a14700; --accent-fonce: #7f3800; --accent-clair: #fdf2e8;
+  font: 16px/1.45 "Public Sans", sans-serif; color: var(--encre); background: #fff; padding: 0; border: 0;
+  * { box-sizing: border-box; margin: 0; }
+  [hidden] { display: none !important; }
+  button, input, textarea, select { font: inherit; color: inherit; letter-spacing: inherit; }
+  button { background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+  button:disabled { cursor: not-allowed; }
+  h1, h2, h3 { font-size: inherit; font-weight: inherit; line-height: 1.25; text-wrap: balance; }
+  ul, ol { list-style: none; padding: 0; }
+  .ic { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .coupe { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  /* En-tête d'outil */
+  .tete { height: 58px; display: flex; align-items: center; gap: 14px; padding: 0 24px; border-bottom: 1px solid var(--filet); background: #fff; }
+  .marque { display: flex; align-items: center; gap: 11px; font-weight: 680; font-size: 18px; }
+  .marque svg { width: 26px; height: 26px; flex: none; }
+  .outil { padding-left: 14px; border-left: 1px solid var(--filet2); color: var(--texte2); font-size: 17px; }
+  .poste { margin-left: auto; color: var(--texte2); display: flex; align-items: center; gap: 20px; }
+  .poste b { color: var(--encre); font-weight: 600; }
+  /* Boutons */
+  .bt { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 40px; padding: 0 16px; border: 1px solid var(--filet2); border-radius: 6px; font-weight: 580; background: #fff; white-space: nowrap; }
+  .bt:hover { border-color: #8d919b; }
+  .bt.fort { background: var(--accent); border-color: var(--accent); color: var(--sur-accent, #fff); }
+  .bt.fort:hover { background: var(--accent-fonce); border-color: var(--accent-fonce); }
+  .bt:disabled { background: var(--gris2); border-color: var(--gris2); color: #5f636c; }
+  /* États : toujours un signe et un mot */
+  .etat { display: inline-flex; align-items: center; gap: 7px; font-weight: 580; white-space: nowrap; }
+  .etat .ic { width: 17px; height: 17px; }
+  .etat.relire { color: var(--accent-texte, var(--accent)); }
+  .etat.ok { color: var(--vert); } .etat.non { color: var(--rouge); } .etat.neutre { color: var(--texte2); font-weight: 480; }
+  .plan { display: grid; grid-template-columns: 452px minmax(0, 1fr) 468px; height: calc(100vh - 58px); }
+  .plan > * { min-height: 0; min-width: 0; }
+  .file { border-right: 1px solid var(--filet); overflow-y: auto; }
+  .file h2 { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; height: 36px; padding: 0 20px 0 24px; background: var(--gris); border-bottom: 1px solid var(--filet); font-size: 15px; font-weight: 620; }
+  .file h2:not(:first-child) { border-top: 0; }
+  .file h2 span { color: var(--texte2); font-weight: 480; }
+  .dem { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; width: 100%; padding: 9px 20px 9px 21px; border-left: 3px solid transparent; border-bottom: 1px solid var(--filet); height: 66px; align-content: center; }
+  .dem:hover { background: var(--gris); }
+  .dem[aria-pressed=true] { background: var(--accent-clair); border-left-color: var(--accent); }
+  .dem b { font-weight: 620; } .dem time { color: var(--texte2); font-size: 15px; text-align: right; }
+  .dem .obj { color: #3b3e46; font-size: 15px; } .dem .srv { font-size: 15px; text-align: right; }
+  .dem .srv.vide-srv { color: var(--texte2); }
+  .message { overflow-y: auto; padding: 34px 44px 40px; }
+  .message h1 { font-size: 26px; font-weight: 660; letter-spacing: -.012em; }
+  .meta { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 2px 44px; margin: 20px 0 26px; padding: 15px 0; border-block: 1px solid var(--filet); }
+  .meta dt { color: var(--texte2); font-size: 15px; grid-row: 1; } .meta dd { padding: 0; font-weight: 560; }
+  .corps { font-size: 18px; line-height: 1.62; max-width: 68ch; } .corps p + p { margin-top: 15px; }
+  .decision { border-left: 1px solid var(--filet); padding: 30px 28px; overflow-y: auto; display: flex; flex-direction: column; }
+  .decision h2 { font-size: 15px; color: var(--texte2); font-weight: 480; }
+  .verdict { font-size: 28px; font-weight: 680; letter-spacing: -.015em; margin-top: 3px; display: flex; align-items: center; gap: 10px; line-height: 1.2; } .verdict .ic { width: 25px; height: 25px; } .verdict.relire { color: var(--accent); }
+  .regle { margin-top: 12px; padding-bottom: 24px; } .regle b { font-weight: 620; } .regle p + p { color: var(--texte2); margin-top: 5px; }
+  .choix-t { display: flex; justify-content: space-between; font-weight: 620; margin-bottom: 9px; } .choix-t span { font-weight: 440; color: var(--texte2); font-size: 15px; }
+  .choix { border: 1px solid var(--filet2); border-radius: 7px; overflow: hidden; }
+  .choix button { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; width: 100%; padding: 9px 14px; min-height: 60px; } .choix li + li { border-top: 1px solid var(--filet); }
+  .choix button:hover { background: var(--gris); } .choix b { font-weight: 620; display: block; } .choix small { font-size: 15px; color: var(--texte2); }
+  .choix em { font-style: normal; font-size: 15px; font-weight: 580; color: var(--accent); }
+  .choix [aria-pressed=true], .choix [aria-pressed=true]:hover { background: var(--accent); color: #fff; } .choix [aria-pressed=true] :is(small, em) { color: #fff; }
+  .valider { width: 100%; min-height: 48px; margin-bottom: 26px; font-size: 17px; }
+  .trace { margin-top: auto; padding-top: 24px; } .trace h3 { font-weight: 620; margin-bottom: 8px; display: flex; gap: 8px; align-items: center; } .trace dl { display: grid; grid-template-columns: 150px 1fr; font-size: 15px; } .trace dt { color: var(--texte2); } .trace dt, .trace dd { padding: 6px 0; border-top: 1px solid var(--filet); }
+  .derniers li { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto; gap: 12px; padding: 8px 0; border-top: 1px solid var(--filet); font-size: 15px; } .derniers li > :first-child { color: var(--texte2); } .derniers li > :last-child { font-weight: 560; display: flex; align-items: center; gap: 6px; } .derniers s { color: var(--texte2); font-weight: 440; } .derniers .ic { width: 15px; height: 15px; color: var(--texte2); }
+  .hors { width: 100%; margin-top: 10px; justify-content: center; } .hors[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+}
