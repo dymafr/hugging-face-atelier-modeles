@@ -61,3 +61,29 @@ uvx picklescan --path essais/poids-recus.pt
 ```
 
 Les entreprises, les personnes et les demandes sont inventées.
+
+## Crédits
+
+### Modèles
+
+Ils ne sont pas dans Git : les programmes les téléchargent.
+
+- [MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7](https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7), MIT : premier modèle.
+- [Horizon-Labs/multilingual-zeroshot-small](https://huggingface.co/Horizon-Labs/multilingual-zeroshot-small), Apache 2.0 : modèle de l'écran Aiguillage.
+- [almanach/camembertav2-base](https://huggingface.co/almanach/camembertav2-base), MIT : modèle de départ de l'entraînement.
+
+### Réponses de modèles gardées ici
+
+Ces fichiers contiennent ce que les modèles ont répondu, pas les modèles.
+
+- `premier.json`, `premier_phrases.json` : mDeBERTa.
+- `second.json`, `second_mots.json` : multilingual-zeroshot-small.
+- `grand.json` : [deepseek-ai/DeepSeek-V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813), MIT, chez DeepInfra.
+
+### Polices
+
+- Public Sans, The Public Sans Project Authors, licence SIL Open Font License 1.1 : texte dans `interface/LICENCE-public-sans.txt`.
+
+### Icônes
+
+- Icônes des écrans : [Lucide](https://lucide.dev), Copyright (c) 2026 Lucide Icons and Contributors, licence ISC. Une partie vient de Feather, Copyright (c) 2013-present Cole Bemis, licence MIT. Textes dans `credits/LICENCE-lucide.txt`. Changements : tracés simplifiés et recopiés dans les programmes.
